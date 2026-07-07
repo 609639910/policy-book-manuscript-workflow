@@ -1,0 +1,23 @@
+{
+  "skill_name": "policy-book-manuscript-workflow",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请在当前两章终稿基础上做最后一轮清稿，不要大幅扩写。重点处理图表编号、重复图题、异常空格、GB/T 7714参考文献和Word导出。",
+      "expected_output": "Creates a new cleaned manuscript version without overwriting the original, standardizes figure/table lead-ins, captions and explanations, checks numbering, references, abnormal spaces, and exports Markdown plus DOCX inside the project folder.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "老师说这一章还像提纲，请按书稿风格扩写到3.5万字左右，多参考英文标准和数据库案例，但正文不要写[1]这种编号引用。",
+      "expected_output": "Inspects instructions and newest draft first, builds or uses literature cards, expands with mechanisms and examples rather than repeated claims, preserves structure, keeps references at chapter end without body numbered citations.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这些流程图太丑了，帮我用R重画，字体宋体加Times New Roman，导出每张图可单独运行的脚本和SVG，图题只放正文图下。",
+      "expected_output": "Creates standalone project-local figure scripts, exports editable SVG/PDF/PNG, uses consistent soft colors and fonts, updates manuscript figure blocks so titles appear only below figures with one lead-in and one explanation.",
+      "files": []
+    }
+  ]
+}
